@@ -1,6 +1,6 @@
 cask "excalibur" do
-  version "0.6.1"
-  sha256 "cf295dcfb6a76483ddb447e93b7a389392bc3a57a66ef89a3b4e1912a11f5880"
+  version "0.8.2"
+  sha256 "ce1acc282adb764b8e888728e954d94aee0f30dc9c6b501cb747e35b2fd2c572"
 
   url "https://github.com/laetho/homebrew-excalibur/releases/download/v#{version}/Excalibur-macos-universal.zip"
   name "Excalibur"
